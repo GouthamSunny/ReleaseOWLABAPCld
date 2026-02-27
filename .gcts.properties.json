@@ -1,0 +1,12 @@
+{
+  "name": "zclouddem",
+  "version": "1.0.0",
+  "description": "ZCLOUDDEM",
+  "repositoryLayout": {
+    "format": "json",
+    "formatVersion": "6",
+    "keepClient": "false",
+    "metaInformation": ".gctsmetadata/",
+    "tableContent": "true"
+  }
+}
