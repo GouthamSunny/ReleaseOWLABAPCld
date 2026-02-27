@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "ZCLOUDDEM",
   "repositoryLayout": {
+    "fingerprintSeckey": "/BYOG/FPRINT_RT/76E01434A1B21FD184FA091FB6EA91E9_0",
     "format": "json",
     "formatVersion": "6",
     "keepClient": "false",
